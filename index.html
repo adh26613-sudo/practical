@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="todo-app">
+        <header>
+            <h1>Todo List</h1>
+            <p>Track tasks, complete them, and keep your day organized.</p>
+        </header>
+
+        <section class="todo-panel">
+            <form id="todo-form" class="todo-form">
+                <input id="todo-input" type="text" placeholder="What I ?" autocomplete="off">
+                <button type="submit">Add</button>
+            </form>
+
+            <div class="todo-summary">
+                <span id="todo-count">0 tasks</span>
+                <button id="clear-completed" class="secondary">Clear completed</button>
+            </div>
+
+            <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi‑Restaurant Showcase</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Restaurant Showcase</h1>
+    <nav>
+      <a href="#zaika">Zaika Cafe</a>
+      <a href="#spoon">Spoon</a>
+      <a href="#nescafe">Nescafé</a>
+    </nav>
+  </header>
+
+  <section id="zaika" class="restaurant">
+    <img src="images/zaika.jpg" alt="Zaika Cafe">
+    <h2>Zaika Cafe</h2>
+    <p>Zaika Cafe blends industrial charm with rustic warmth, located in Gurgaon, Haryana :contentReference[oaicite:1]{index=1}.</p>
+    <button onclick="showMenu('zaika')">See Menu</button>
+    <div class="menu hidden" id="zaika‑menu">
+      <!-- add sample menu items -->
+    </div>
+  </section>
+
+  <section id="spoon" class="restaurant">
+    <img src="images/spoon.jpg" alt="Spoon Restaurant">
+    <h2>Spoon</h2>
+    <p>Spoon features fresh daily menus, events, and specialty coffees :contentReference[oaicite:2]{index=2}.</p>
+    <button onclick="showMenu('spoon')">See Menu</button>
+    <div class="menu hidden" id="spoon‑menu">
+      <!-- add sample menu items -->
+    </div>
+  </section>
+
+  <section id="nescafe" class="restaurant">
+    <img src="images/nescafe.jpg" alt="Nescafé">
+    <h2>Nescafé</h2>
+    <p>Nescafé is a globally recognized instant coffee brand, launched in 1938 :contentReference[oaicite:3]{index=3}.</p>
+    <button onclick="showMenu('nescafe')">See Menu</button>
+    <div class="menu hidden" id="nescafe‑menu">
+      <!-- add sample menu items -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Multi‑Restaurant Demo</p>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
